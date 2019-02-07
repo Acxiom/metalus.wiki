@@ -7,7 +7,7 @@ Welcome to the spark-pipeline-driver wiki!
 * [Examples](https://github.com/Acxiom/spark-pipeline-driver/blob/develop/pipeline-drivers-examples/readme.md)
 ## Future
 * [Application Jars](Application-Jars)
-* [AWS Steps](AWS Steps)
+* [AWS Steps](AWS-Steps)
 * Grouping Steps
 * Filtering Steps
 * SFTP Steps
