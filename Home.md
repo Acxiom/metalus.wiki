@@ -13,3 +13,4 @@ Welcome to the spark-pipeline-driver wiki!
 * SFTP Steps
 * Join Steps
 * API Steps
+* Parallel Step Execution
