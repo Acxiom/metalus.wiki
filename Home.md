@@ -1,4 +1,3 @@
-Welcome to the spark-pipeline-driver wiki!
 ## Documentation Links
 * [Project Overview](https://github.com/Acxiom/spark-pipeline-driver/blob/develop/readme.md)
 * [Spark Pipeline Engine](https://github.com/Acxiom/spark-pipeline-driver/blob/develop/spark-pipeline-engine/readme.md)
