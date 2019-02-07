@@ -5,7 +5,7 @@ Welcome to the spark-pipeline-driver wiki!
 * [Common Steps](https://github.com/Acxiom/spark-pipeline-driver/blob/develop/common-pipeline-steps/readme.md)
 * [Streaming Pipeline Drivers](https://github.com/Acxiom/spark-pipeline-driver/blob/develop/streaming-pipeline-drivers/readme.md)
 * [Examples](https://github.com/Acxiom/spark-pipeline-driver/blob/develop/pipeline-drivers-examples/readme.md)
-## Future
+## Future Ideas
 * [Application Jars](Application-Jars)
 * [AWS Steps](AWS-Steps)
 * Grouping Steps
