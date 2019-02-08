@@ -8,7 +8,6 @@
 * [Application Jars](Application-Jars)
 * [AWS Steps](AWS-Steps)
 * Grouping Steps
-* Filtering Steps
 * SFTP Steps
 * Join Steps
 * API Steps
