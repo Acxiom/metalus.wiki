@@ -1,0 +1,20 @@
+* Improved Documentation
+* Metadata Extractor is now extensible
+  * Added the ability to extract pipeline json from a jar and push it to an API
+* PipelineManager will now look for pipeline JSON on the classpath (metadata/pipelines) if all other methods fail.
+* ApplicationUtils will now use PipelineManager to find pipelines that aren't part of the execution or the appliction level pipelines.
+* Provided a mechanism that allows a step to update it's metrics without using a PipelineListener
+* Added build profiles to make building different versions easier.
+* Created the metalus-mongo step library
+* Created steps to persist, unpersist, add a recordId to records and add a static column to a DataFrame
+* Created several pipelines within the metalus-common step library
+  * SG_SftpToHdfs - A step group pipeline that will download a file from SFTP to HDFS and open it as a DataFrame
+  * DownloadToBronzeHdfs - A pipeline that will download a file from SFTP to HDFS and write the data as parquet
+* Added a new function to the HttpRestClient that allows posting a JSON string (configurable) to a path.
+* Exposed a helper function to load an HttpRestClient from command line parameters through DriverUtils.
+* DriverUtils.loadJsonFromFile will now provide parameters when initializing the class.
+* **Bugfix** - ApplicationUtils performs a deeper check when looking at class overrides to avoid failing on empty objects.
+* **Bugfix** - When converting a JSON document to a case class where an attribute is null, the null is interpreted as a valid value.
+* **Bugfix** - Exceptions thrown in a fork/join do not get logged
+* **Bugfix** - Marked metalus-core dependency in metalus-common as provided
+* **Bugfix** - Fixed an issue where class constructors with default parameters failed to load
