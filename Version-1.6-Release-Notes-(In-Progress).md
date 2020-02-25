@@ -1,4 +1,5 @@
 * Improved Documentation
+* Implemented _Global Links_ - the ability to provide shortcuts when mapping assets across pipelines and executions
 * Metadata Extractor is now extensible
   * Added the ability to extract pipeline json from a jar and push it to an API
 * PipelineManager will now look for pipeline JSON on the classpath (metadata/pipelines) if all other methods fail.
