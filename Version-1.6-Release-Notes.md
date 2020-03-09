@@ -23,6 +23,8 @@
 # 1.6.2 (in progress)
 * S3FileManager authentication is now optional
 * FileManager now has a list directory function
-* Dependency Manager script can now download jars instead of requiring them to be local
+* Dependency Manager script can now download jars instead of requiring them to be local.
+* Dependency Manager now logs a warning when two versions of the same dependency are found.
 * Exposed HttpRestClient functions in ApiSteps
 * **Bugfix** - Metadata extractor no longer includes dependencies during extraction
+* **Bugfix** - Handle errors from metadata-extractor and dependency-resolver scripts
