@@ -24,4 +24,5 @@
 * S3FileManager authentication is now optional
 * FileManager now has a list directory function
 * Dependency Manager script can now download jars instead of requiring them to be local
+* Exposed HttpRestClient functions in ApiSteps
 * **Bugfix** - Metadata extractor no longer includes dependencies during extraction
