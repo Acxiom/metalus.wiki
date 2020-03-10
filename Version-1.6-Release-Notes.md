@@ -28,3 +28,4 @@
 * Exposed HttpRestClient functions in ApiSteps
 * **Bugfix** - Metadata extractor no longer includes dependencies during extraction
 * **Bugfix** - Handle errors from metadata-extractor and dependency-resolver scripts
+* **Bugfix** - DependencyManager now handles alphanumeric versions.
