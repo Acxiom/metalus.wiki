@@ -25,7 +25,11 @@
 * FileManager now has a list directory function
 * Dependency Manager script can now download jars instead of requiring them to be local.
 * Dependency Manager now logs a warning when two versions of the same dependency are found.
-* Exposed HttpRestClient functions in ApiSteps
+* Dependency Manager now handles alphanumeric versions.
+* Exposed HttpRestClient functions in ApiSteps.
+* None will now be injected to an Option parameter when a valid mapping cannot be found.
+* Step resolution code will now honor 'pkg' attribute of step metadata.
+* All step packages will be scanned when a step function cannot be found in the first object it encounters.
 * **Bugfix** - Metadata extractor no longer includes dependencies during extraction
 * **Bugfix** - Handle errors from metadata-extractor and dependency-resolver scripts
 * **Bugfix** - DependencyManager now handles alphanumeric versions.
