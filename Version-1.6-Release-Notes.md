@@ -20,7 +20,7 @@
 * **Bugfix** - Exceptions thrown in a fork/join do not get logged
 * **Bugfix** - Marked metalus-core dependency in metalus-common as provided
 * **Bugfix** - Fixed an issue where class constructors with default parameters failed to load
-# 1.6.2 (in progress)
+# 1.6.2
 * S3FileManager authentication is now optional
 * FileManager now has a list directory function
 * Dependency Manager script can now download jars instead of requiring them to be local.
