@@ -37,4 +37,7 @@
 * Decrease the size of Metalus Application jar
 * Added steps/functions to retrieve last modified date and headers for a path
 * Improved dependency management features
+* Added ability to pass in log levels for custom classes using the customLogLevel command line parameter
+* Changed runtime mapping parameter recursive behavior
+* SFTPSteps and SFTPFileManager now take a timeout (input parameters are now options)
 * **Bugfix** - Improved the metalus-utils scripts to handle log messages better
