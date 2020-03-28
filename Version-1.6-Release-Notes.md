@@ -33,7 +33,7 @@
 * **Bugfix** - Metadata extractor no longer includes dependencies during extraction
 * **Bugfix** - Handle errors from metadata-extractor and dependency-resolver scripts
 * **Bugfix** - DependencyManager now handles alphanumeric versions.
-# 1.6.3 (In Progress)
+# 1.6.3
 * Decrease the size of Metalus Application jar
 * Added steps/functions to retrieve last modified date and headers for a path
 * Improved dependency management features
