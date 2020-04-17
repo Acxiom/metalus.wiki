@@ -46,4 +46,5 @@
 * User can now define where jars are staged during metadata extraction rather than the default _staging_ directory
 * Added option to clean staging directory after process complete
 * Added new common steps: RepartitionDataFrame and SortDataFrame
-* **Bugfix**Passing the _--repo__ flag to the metadata-extractor script was not being honored
+* **Bugfix** Passing the _--repo_ flag to the metadata-extractor script was not being honored
+* **Bugfix** Enabled metalus-aws metadata extraction
