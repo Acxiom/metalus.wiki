@@ -46,5 +46,6 @@
 * User can now define where jars are staged during metadata extraction rather than the default _staging_ directory
 * Added option to clean staging directory after process complete
 * Added new common steps: RepartitionDataFrame and SortDataFrame
+* Added _SessionAuthorization_ to allow authenticating to a url that sets a cookie header (session)
 * **Bugfix** Passing the _--repo_ flag to the metadata-extractor script was not being honored
 * **Bugfix** Enabled metalus-aws metadata extraction
