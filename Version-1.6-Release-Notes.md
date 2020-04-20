@@ -49,6 +49,7 @@
 * Added _SessionAuthorization_ to allow authenticating to a url that sets a cookie header (session)
 * DataFrame reader and writer options are now optional
 * Added an additional classpath option to the metadata-extractor script for jars not in dependencies.json
+* Added _StringSteps_ to the common step library for working with strings
 * **Bugfix** Passing the _--repo_ flag to the metadata-extractor script was not being honored
 * **Bugfix** Enabled metalus-aws metadata extraction
 * **Bugfix** Fixed an issue where hadoop annotations were causing step metadata extractor to fail.
