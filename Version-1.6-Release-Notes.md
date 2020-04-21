@@ -43,6 +43,7 @@
 * **Bugfix** - Improved the metalus-utils scripts to handle log messages better
 # 1.6.4
 * Dependency Resolver has been optimized to pull a resource once when it is referenced by multiple step libraries
+* MavenDependencyResolver closes connections that previously were left open
 * User can now define where jars are staged during metadata extraction rather than the default _staging_ directory
 * Added option to clean staging directory after process complete
 * Added new common steps: _RepartitionDataFrame_ and _SortDataFrame_
