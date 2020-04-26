@@ -54,3 +54,8 @@
 * **Bugfix** Passing the _--repo_ flag to the metadata-extractor script was not being honored
 * **Bugfix** Enabled metalus-aws metadata extraction
 * **Bugfix** Fixed an issue where hadoop annotations were causing step metadata extractor to fail.
+# 1.6.5
+* Added the ability to pass the parent pipeline globals to the step group pipeline (useParentGlobals)
+* ApplicationDriverSetup now pass the value of _validateArgumentTypes_ when loading classes
+* **Bugfix** Key not found when using branch steps in a step group pipeline
+* **Bugfix** Issue with the list wrapping code
