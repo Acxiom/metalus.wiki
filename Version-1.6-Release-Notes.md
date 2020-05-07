@@ -59,3 +59,8 @@
 * ApplicationDriverSetup now pass the value of _validateArgumentTypes_ when loading classes
 * **Bugfix** Key not found when using branch steps in a step group pipeline
 * **Bugfix** Issue with the list wrapping code
+# 1.6.6
+* Introduced _nextStepOnError_ as a way to control flow when a step throws an error but the pipeline should not just stop
+* Introduced _LastStepId_ as a way to access the response of the last step when it is not known. Useful when using _nextStepOnError_
+* **Bugfix** Fixed issue when a newer version of a jar is found, it was appending instead of overwriting
+* **Bugfix** Fixed mapByType to return None when the value is missing and the target parameter takes an Option
