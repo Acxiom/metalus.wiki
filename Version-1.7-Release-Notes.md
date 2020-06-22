@@ -1,0 +1,15 @@
+# 1.7.0 (In-Progress)
+## Google Cloud Step Library
+## AWS Step library
+* Fixed an issue with writing empty files
+* Increased multipart upload size from 5M to 50M in S3OutputStream
+## Common Step Library
+* Added a new Scala step that takes a map of values with type derivation
+* Added a new Javascript step that takes a map of values
+* Added two new string replace steps
+## Core
+* Step types are now case insensitive
+* Fixed an issue when a None is returned, the default value is now used
+* Support simple method execution in mappings
+* Fixed an issue where an inline list within an inline map would not get expanded
+* Introduced StreamingDataParser to allow more control over the streaming drivers parsing incoming data
