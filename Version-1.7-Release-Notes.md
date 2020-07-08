@@ -16,3 +16,4 @@
 * Support simple method execution in mappings
 * Fixed an issue where an inline list within an inline map would not get expanded
 * Introduced StreamingDataParser API to allow more control over the streaming drivers parsing incoming data
+* Spark 3 is now supported
