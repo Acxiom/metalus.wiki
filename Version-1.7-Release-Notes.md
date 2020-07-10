@@ -6,6 +6,9 @@
 ## AWS Step library
 * Fixed an issue with writing empty files
 * Increased multipart upload size from 5M to 50M in S3OutputStream
+* Added a step to write a DataFrame to a Kinesis stream
+* Fixed several issues with the KinesisPipelineDriver
+* Fixed several issue related to S3 paths
 ## Common Step Library
 * Added a new Scala step that takes a map of values with type derivation
 * Added a new Javascript step that takes a map of values
