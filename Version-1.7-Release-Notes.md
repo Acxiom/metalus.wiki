@@ -11,6 +11,7 @@
 * Added a new Javascript step that takes a map of values
 * Added two new string replace steps
 * Added steps to load and save using DataFrame options
+* Fixed an issue with using || in PipelineMappings
 ## Core
 * Step types are now case insensitive
 * Fixed an issue when a None is returned, the default value is now used
