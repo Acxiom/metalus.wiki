@@ -3,12 +3,14 @@
 * PubSub streaming pipeline driver
 * GCSFileManager for working with GCS
 * GCSSteps with support for DataFrames
+* PubSub Steps DataFrame writeToStream
 ## AWS Step library
 * Fixed an issue with writing empty files
 * Increased multipart upload size from 5M to 50M in S3OutputStream
 * Added a step to write a DataFrame to a Kinesis stream
 * Fixed several issues with the KinesisPipelineDriver
 * Fixed several issue related to S3 paths
+* Kinesis Steps DataFrame writeToStream
 ## Common Step Library
 * Added a new Scala step that takes a map of values with type derivation
 * Added a new Javascript step that takes a map of values
@@ -23,3 +25,4 @@
 * Introduced StreamingDataParser API to allow more control over the streaming drivers parsing incoming data
 * Spark 3 is now supported
 * Added the ability to use the || syntax in an inline map
+## Kafka Step Library
