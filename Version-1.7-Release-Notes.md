@@ -32,3 +32,6 @@
 * Added the ability to use the || syntax in an inline map
 * Introduced new Credential API to make managing credentials easier
 * Created new StepParameters annotation to make documenting parameters easier. This includes a description field for parameters.
+* HttpRestClient can now be configured to accept self signed certificates for HTTPS connections.
+## Metadata Extractor
+* MetadtaExtractor and DependencyResolver utilities will now allow self signed certificates when making calls to HTTPS URLs.
