@@ -2,17 +2,20 @@
 ## (New) Kafka Step Library
 * Added a step to write a DataFrame to a Kafka Topic
 * Migrated KafkaPipelineDriver from metlaus-core
+* Publish single message to Kafka topic
 ## (New) Google Cloud Step Library
 * PubSub streaming pipeline driver
 * GCSFileManager for working with GCS
 * GCSSteps with support for DataFrames
 * PubSub Steps DataFrame writeToStream
+* Publish single message to PubSub
 ## AWS Step library
 * Fixed an issue with writing empty files
 * Increased multipart upload size from 5M to 50M in S3OutputStream
 * Added a step to write a DataFrame to a Kinesis stream
 * Fixed several issues with the KinesisPipelineDriver
 * Fixed several issue related to S3 paths
+* Publish single message to Kinesis
 ## Common Step Library
 * Added a new Scala step that takes a map of values with type derivation
 * Added a new Javascript step that takes a map of values
@@ -28,3 +31,4 @@
 * Spark 3 is now supported
 * Added the ability to use the || syntax in an inline map
 * Introduced new Credential API to make managing credentials easier
+* Created new StepParameters annotation to make documenting parameters easier. This includes a description field for parameters.
