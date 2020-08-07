@@ -22,7 +22,7 @@
 * Added two new string replace steps
 * Added steps to load and save using DataFrame options
 * Introduced a new JSONSteps library for working with JSON.
-* TransformationSteps now offer more fine grained transformations.
+* TransformationSteps now expose common transforms: selectExpressions, addColumn, addColumns, dropColumns, join, groupBy, and union.
 ## Core
 * Step types are now case insensitive
 * Fixed an issue when a None is returned, the default value is now used
@@ -35,6 +35,8 @@
 * Created new StepParameters annotation to make documenting parameters easier. This includes a description field for parameters.
 * HttpRestClient can now be configured to accept self signed certificates for HTTPS connections.
 * Step Groups may now specify the _stepGroupResult_ parameter at the pipeline level or add a parameter of type _result_ which will allow specifying a single result instead of the map of results.
+* Added new step parameter type: scalascript. Step parameters with this type will be executed as a script, with the resulted passed to the step.
+* Added castToType method, which will handle type conversions for numeric, boolean, and string types. The conversions will be applied to the return value of the mapParameter method.
 ## Metadata Extractor
 * MetadtaExtractor and DependencyResolver utilities will now allow self signed certificates when making calls to HTTPS URLs.
 * DependencyResolver will now attempt to retry a copy in the event the copy fails.
