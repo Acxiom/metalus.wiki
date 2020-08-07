@@ -21,7 +21,8 @@
 * Added a new Javascript step that takes a map of values
 * Added two new string replace steps
 * Added steps to load and save using DataFrame options
-* Fixed an issue with using || in PipelineMappings
+* Introduced a new JSONSteps library for working with JSON.
+* TransformationSteps now offer more fine grained transformations.
 ## Core
 * Step types are now case insensitive
 * Fixed an issue when a None is returned, the default value is now used
@@ -33,5 +34,7 @@
 * Introduced new Credential API to make managing credentials easier
 * Created new StepParameters annotation to make documenting parameters easier. This includes a description field for parameters.
 * HttpRestClient can now be configured to accept self signed certificates for HTTPS connections.
+* Step Groups may now specify the _stepGroupResult_ parameter at the pipeline level or add a parameter of type _result_ which will allow specifying a single result instead of the map of results.
 ## Metadata Extractor
 * MetadtaExtractor and DependencyResolver utilities will now allow self signed certificates when making calls to HTTPS URLs.
+* DependencyResolver will now attempt to retry a copy in the event the copy fails.
