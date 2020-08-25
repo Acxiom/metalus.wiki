@@ -43,3 +43,5 @@
 ## Metadata Extractor
 * MetadataExtractor and DependencyResolver utilities will now allow self signed certificates when making calls to HTTPS URLs.
 * DependencyResolver will now attempt to retry a copy in the event the copy fails.
+## Breaking Changes
+* PipelineSteMapper _mapByType_ function signature has changed. This only affects custom mappers.
