@@ -38,5 +38,5 @@
 * Added new step parameter type: scalascript. Step parameters with this type will be executed as a script, with the resulted passed to the step.
 * Added castToType method, which will handle type conversions for numeric, boolean, and string types. The conversions will be applied to the return value of the mapParameter method.
 ## Metadata Extractor
-* MetadtaExtractor and DependencyResolver utilities will now allow self signed certificates when making calls to HTTPS URLs.
+* MetadataExtractor and DependencyResolver utilities will now allow self signed certificates when making calls to HTTPS URLs.
 * DependencyResolver will now attempt to retry a copy in the event the copy fails.
