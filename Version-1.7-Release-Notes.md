@@ -1,4 +1,4 @@
-# 1.7.0 (In-Progress)
+# 1.7.0
 ## (New) Kafka Step Library
 * Added a step to write a DataFrame to a Kafka Topic
 * Migrated KafkaPipelineDriver from metlaus-core
@@ -9,6 +9,7 @@
 * GCSSteps with support for DataFrames
 * PubSub Steps DataFrame writeToStream
 * Publish single message to PubSub
+* Provide GCP implementations for the new Credentials API
 ## AWS Step library
 * Fixed an issue with writing empty files
 * Increased multipart upload size from 5M to 50M in S3OutputStream
@@ -16,6 +17,7 @@
 * Fixed several issues with the KinesisPipelineDriver
 * Fixed several issue related to S3 paths
 * Publish single message to Kinesis
+* Provide AWS implementations for the new Credentials API
 ## Common Step Library
 * Added a new Scala step that takes a map of values with type derivation
 * Added a new Javascript step that takes a map of values
@@ -23,6 +25,7 @@
 * Added steps to load and save using DataFrame options
 * Introduced a new JSONSteps library for working with JSON.
 * TransformationSteps now expose common transforms: selectExpressions, addColumn, addColumns, dropColumns, join, groupBy, and union.
+* JDBCSteps add three more steps: getConnection, executeSql and closeConnection
 ## Core
 * Step types are now case insensitive
 * Fixed an issue when a None is returned, the default value is now used
@@ -30,16 +33,20 @@
 * Fixed an issue where an inline list within an inline map would not get expanded
 * Introduced StreamingDataParser API to allow more control over the streaming drivers parsing incoming data
 * Spark 3 is now supported
-* Added the ability to use the || syntax in an inline map
+* Added the ability to use the alternate mapping (||) syntax in an inline map/list
 * Introduced new Credential API to make managing credentials easier
 * Created new StepParameters annotation to make documenting parameters easier. This includes a description field for parameters.
 * HttpRestClient can now be configured to accept self signed certificates for HTTPS connections.
-* Step Groups may now specify the _stepGroupResult_ parameter at the pipeline level or add a parameter of type _result_ which will allow specifying a single result instead of the map of results.
+* Step Groups may now specify the _stepGroupResult_ parameter at the pipeline level or add a parameter of type _result_ which will allow specifying a single result instead of the map of results. The mapped results will be placed in the secondary return type.
 * Added new step parameter type: scalascript. Step parameters with this type will be executed as a script, with the resulted passed to the step.
 * Added castToType method, which will handle type conversions for numeric, boolean, and string types. The conversions will be applied to the return value of the mapParameter method.
 * Ability to specify custom JSON4s serializers within the Application JSON.
 * Exposed execution results to the driver.
 * Added the ability for drivers to automatically retry failed execution plans.
+* PipelineContext has a new function to retrieve a global value and automatically cast to a type: getGlobalAsType[T]
+* Step audit metrics now contain the start/end Spark executor count
+* Provided default implementations for two deprecated functions in DriverSetup: pipelines and initialPipelineId
+* Removed two deprecated functions form the ApplicationDriverSetup: pipelines and initialPipelineId
 ## Metadata Extractor
 * MetadataExtractor and DependencyResolver utilities will now allow self signed certificates when making calls to HTTPS URLs.
 * DependencyResolver will now attempt to retry a copy in the event the copy fails.
