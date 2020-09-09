@@ -52,3 +52,10 @@
 * DependencyResolver will now attempt to retry a copy in the event the copy fails.
 ## Breaking Changes
 * PipelineStepMapper _mapByType_ function signature has changed. This only affects custom mappers.
+
+# 1.7.1
+* Updated documentation including the application example
+* Fixed an issue with populating lists
+* Fixed an issue with scalascript steps to fail when passed an enumeration value
+* Fixed an issue where PipelineContext functions getGlobalAs and GetGlobalString did not recognize GlobalLinks
+* Fixed an issue where PipelineContext.getGlobals failed if the value was None
