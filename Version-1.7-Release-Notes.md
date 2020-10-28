@@ -59,3 +59,14 @@
 * Fixed an issue with scalascript steps to fail when passed an enumeration value
 * Fixed an issue where PipelineContext functions getGlobalAs and GetGlobalString did not recognize GlobalLinks
 * Fixed an issue where PipelineContext.getGlobals failed if the value was None
+
+# 1.7.2
+* [Enhance Copy Step Jar To Local](https://github.com/Acxiom/metalus/issues/176)
+* [DependencyManager fails to download jar](https://github.com/Acxiom/metalus/issues/177)
+* [Add Flatten DataFrame step to flatten nested fields](https://github.com/Acxiom/metalus/issues/178)
+* [Add second generic type to StreamingDataParser to allow usage of DataSet[R]](https://github.com/Acxiom/metalus/issues/181)
+* [Globals should not expand the returned value unless it is a global link](https://github.com/Acxiom/metalus/issues/182)
+* [ApplicationDriverSetup should use globals and parameters in credentialProvider function](https://github.com/Acxiom/metalus/issues/186)
+* [Add exception to PipelineExecutionResult](https://github.com/Acxiom/metalus/issues/193)
+* [nextStepOnError fails inside fork group](https://github.com/Acxiom/metalus/issues/196)
+* [S3FileManager fails when key/secret not provided](https://github.com/Acxiom/metalus/issues/197)
