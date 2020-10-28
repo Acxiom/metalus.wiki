@@ -70,3 +70,6 @@
 * [Add exception to PipelineExecutionResult](https://github.com/Acxiom/metalus/issues/193)
 * [nextStepOnError fails inside fork group](https://github.com/Acxiom/metalus/issues/196)
 * [S3FileManager fails when key/secret not provided](https://github.com/Acxiom/metalus/issues/197)
+* Added support for DataSet
+* Added new parameter _processEmptyRDD_ within streaming drivers to allow pipelines to be executed after each window has been reached
+* Added a CSVSteps to the common steps library for working with CSV data
