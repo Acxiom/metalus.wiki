@@ -4,15 +4,23 @@ The split and merge step types allow pipeline designers the ability to run diffe
 ## Fork Steps
 * ([#208](https://github.com/Acxiom/metalus/issues/208)) Allow Embedded Fork Steps
 ## Metadata Extractor
-* ([#203](https://github.com/Acxiom/metalus/issues/203))) Create Execution Template Metadata Extractor
+* ([#203](https://github.com/Acxiom/metalus/issues/203))) Create Application and Execution Template Metadata Extractor
 * ([#206](https://github.com/Acxiom/metalus/issues/206))) Metadata Extract Fails for certain versions 
 * ([#204](https://github.com/Acxiom/metalus/issues/204))) Metalus GCP fails during Step Metadata Extraction
 * ([#205](https://github.com/Acxiom/metalus/issues/205))) Maven Dependency Resolver Should verify MD5 if available
 * ([#209](https://github.com/Acxiom/metalus/issues/209))) Implement Custom Form Support for Metadata Extractors
+* Added scopes to the metalus-aws dependencies json to allow easier classpath configuration
 ## Streaming
 * ([#215](https://github.com/Acxiom/metalus/issues/215)) Streaming Drivers Not Stopping on Failure
-* ([#211](https://github.com/Acxiom/metalus/issues/211)) Implement Event Based PipelineListener
+* ([#211](https://github.com/Acxiom/metalus/issues/211)) Implement Event Based PipelineListener (Kinesis, Kafka and Pub/Sub Implementations)
+* ([#211](https://github.com/Acxiom/metalus/issues/211)) Created CombinedPipelineListenener to allow more than one within an application
 * ([#202](https://github.com/Acxiom/metalus/issues/202)) Expose results from streaming executions to be shared between runs
+## Enhancements
+* Audit report is now printed out by the DefaultPipelineListener
+* Added AWS and GCP Secrets Manager Credential Providers
+* Added CredentialSteps to make working with credentials easier
+* ([#212](https://github.com/Acxiom/metalus/issues/212)) Added Credential Mapping (%) character
+* Added step to authenticate (S3) DataFrame outside of normal steps.
 ## Bug Fixes
 * ([#175](https://github.com/Acxiom/metalus/issues/175)) Remove list/object parsing from mapByValue
 * ([#207](https://github.com/Acxiom/metalus/issues/207)) Remove Support for Unsupported Spark 
