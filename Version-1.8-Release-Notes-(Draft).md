@@ -22,6 +22,7 @@ The split and merge step types allow pipeline designers the ability to run diffe
 * Added CredentialSteps to make working with credentials easier
 * ([#212](https://github.com/Acxiom/metalus/issues/212)) Added Credential Mapping (%) character
 * Added step to authenticate (S3) DataFrame outside of normal steps.
+* Added new step object CatalogSteps that exposes many of the methods in spark Catalog class.
 ## Bug Fixes
 * ([#175](https://github.com/Acxiom/metalus/issues/175)) Remove list/object parsing from mapByValue
 * ([#207](https://github.com/Acxiom/metalus/issues/207)) Remove Support for Unsupported Spark (Spark 2.3 and Spark 2.4 with Scala 2.12)
