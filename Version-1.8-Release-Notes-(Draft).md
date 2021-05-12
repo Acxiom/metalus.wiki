@@ -3,6 +3,8 @@
 The split and merge step types allow pipeline designers the ability to run different step sequences in parallel. The merge step is used to indicate where the executions should stop and normal processing resume.
 ## Fork Steps
 * ([#208](https://github.com/Acxiom/metalus/issues/208)) Allow Embedded Fork Steps
+## ([#232](https://github.com/Acxiom/metalus/issues/232)) Delta Lake Steps
+The Metalus Delta Lake project includes step objects for updating, deleting, and merging deltalake datasources. 
 ## Metadata Extractor
 * ([#203](https://github.com/Acxiom/metalus/issues/203)) Create Application and Execution Template Metadata Extractor
 * ([#206](https://github.com/Acxiom/metalus/issues/206)) Metadata Extract Fails for certain versions 
