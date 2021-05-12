@@ -25,3 +25,4 @@ The split and merge step types allow pipeline designers the ability to run diffe
 ## Bug Fixes
 * ([#175](https://github.com/Acxiom/metalus/issues/175)) Remove list/object parsing from mapByValue
 * ([#207](https://github.com/Acxiom/metalus/issues/207)) Remove Support for Unsupported Spark (Spark 2.3 and Spark 2.4 with Scala 2.12)
+* ([#231](https://github.com/Acxiom/metalus/issues/231)) Support auto-casting primitives in PipelineStepMapper.castToType
