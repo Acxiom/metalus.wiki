@@ -15,6 +15,7 @@ The split and merge step types allow pipeline designers the ability to run diffe
 * ([#211](https://github.com/Acxiom/metalus/issues/211)) Implement Event Based PipelineListener (Kinesis, Kafka and Pub/Sub Implementations)
 * ([#211](https://github.com/Acxiom/metalus/issues/211)) Created CombinedPipelineListenener to allow more than one within an application
 * ([#202](https://github.com/Acxiom/metalus/issues/202)) Expose results from streaming executions to be shared between runs
+* Fixed an issue with the KinesisPipelineDriver where the consumer-streams could not be parsed properly
 ## Enhancements
 * Audit report is now printed out by the DefaultPipelineListener
 * Added AWS and GCP Secrets Manager Credential Providers
