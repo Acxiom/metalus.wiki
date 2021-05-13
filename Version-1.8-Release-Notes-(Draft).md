@@ -25,6 +25,7 @@ The Metalus Delta Lake project includes step objects for updating, deleting, and
 * ([#212](https://github.com/Acxiom/metalus/issues/212)) Added Credential Mapping (%) character
 * Added step to authenticate (S3) DataFrame outside of normal steps.
 * Added new step object CatalogSteps that exposes many of the methods in spark Catalog class.
+* ([#233](https://github.com/Acxiom/metalus/issues/233)) Added support for accessing Arrays and Lists elements via index in pipeline mappings
 ## Bug Fixes
 * ([#175](https://github.com/Acxiom/metalus/issues/175)) Remove list/object parsing from mapByValue
 * ([#207](https://github.com/Acxiom/metalus/issues/207)) Remove Support for Unsupported Spark (Spark 2.3 and Spark 2.4 with Scala 2.12)
