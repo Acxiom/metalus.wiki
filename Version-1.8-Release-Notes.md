@@ -39,6 +39,9 @@ The Metalus Delta Lake project includes step objects for updating, deleting, and
 * Spark 3.1 Scala 2.12 has been added
 ## Metadata
 * New execution templates and pipelines have been added to ingest data into Bronze
+## Metalus AWS
+* Added support for role based authentication to the AWSCredential trait.
+* Added support for role based authentication to the KinesisPipelineDriver.
 ## Bug Fixes
 * ([#238](https://github.com/Acxiom/metalus/issues/238)) Inline string concatenation fails when mapped parameters are wrapped in multiple options
 * ([#243](https://github.com/Acxiom/metalus/issues/245)) Comma in datatype of scalascript type parameter causes issues
