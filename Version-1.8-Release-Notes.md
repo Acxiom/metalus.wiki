@@ -32,3 +32,11 @@ The Metalus Delta Lake project includes step objects for updating, deleting, and
 * ([#175](https://github.com/Acxiom/metalus/issues/175)) Remove list/object parsing from mapByValue
 * ([#207](https://github.com/Acxiom/metalus/issues/207)) Remove Support for Unsupported Spark (Spark 2.3 and Spark 2.4 with Scala 2.12)
 * ([#231](https://github.com/Acxiom/metalus/issues/231)) Support auto-casting primitives in PipelineStepMapper.castToType
+
+# 1.8.1 (Draft)
+## Supported Versions
+* Spark 2.4 Scala 2.12 has been restored
+* Spark 3.1 Scala 2.12 has been added
+## Bug Fixes
+* ([#238](https://github.com/Acxiom/metalus/issues/238)) Inline string concatenation fails when mapped parameters are wrapped in multiple options
+* ([#243](https://github.com/Acxiom/metalus/issues/245)) Comma in datatype of scalascript type parameter causes issues
