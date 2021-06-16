@@ -33,7 +33,7 @@ The Metalus Delta Lake project includes step objects for updating, deleting, and
 * ([#207](https://github.com/Acxiom/metalus/issues/207)) Remove Support for Unsupported Spark (Spark 2.3 and Spark 2.4 with Scala 2.12)
 * ([#231](https://github.com/Acxiom/metalus/issues/231)) Support auto-casting primitives in PipelineStepMapper.castToType
 
-# 1.8.1 (Draft)
+# 1.8.1
 ## Supported Versions
 * Spark 2.4 Scala 2.12 has been restored
 * Spark 3.1 Scala 2.12 has been added
