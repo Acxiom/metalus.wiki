@@ -45,3 +45,12 @@ The Metalus Delta Lake project includes step objects for updating, deleting, and
 ## Bug Fixes
 * ([#238](https://github.com/Acxiom/metalus/issues/238)) Inline string concatenation fails when mapped parameters are wrapped in multiple options
 * ([#243](https://github.com/Acxiom/metalus/issues/245)) Comma in datatype of scalascript type parameter causes issues
+# 1.8.2
+## General
+* ([#248](https://github.com/Acxiom/metalus/issues/248)) Added the ability to escape mapping characters within string templates
+* Added PipelineContext to exceptions
+## Metalus AWS
+* ([#247](https://github.com/Acxiom/metalus/issues/247)) Fixed an issue related to consumerStreams with KinesisPipelineDriver.
+* ([#250](https://github.com/Acxiom/metalus/issues/250)) Fixed issues related to AWSSecretsManagerCredemtialProvider.
+## Metalus GCP
+* Created a experimental BigQuerySteps
