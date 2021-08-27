@@ -49,6 +49,7 @@ The Metalus Delta Lake project includes step objects for updating, deleting, and
 ## General
 * ([#248](https://github.com/Acxiom/metalus/issues/248)) Added the ability to escape mapping characters within string templates
 * Added PipelineContext to exceptions
+* Performance improvements for the S3OutputStream
 ## Metalus AWS
 * ([#247](https://github.com/Acxiom/metalus/issues/247)) Fixed an issue related to consumerStreams with KinesisPipelineDriver.
 * ([#250](https://github.com/Acxiom/metalus/issues/250)) Fixed issues related to AWSSecretsManagerCredemtialProvider.
