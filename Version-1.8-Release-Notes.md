@@ -54,7 +54,7 @@ The Metalus Delta Lake project includes step objects for updating, deleting, and
 * ([#247](https://github.com/Acxiom/metalus/issues/247)) Fixed an issue related to consumerStreams with KinesisPipelineDriver.
 ## Metalus GCP
 * Created a experimental BigQuerySteps
-# 1.8.3 (Draft)
+# 1.8.3
 ## [Connectors](https://github.com/Acxiom/metalus/blob/develop/docs/connectors.md)
 * ([#255](https://github.com/Acxiom/metalus/issues/255)) New Connectors Architecture
 * ([#252](https://github.com/Acxiom/metalus/issues/252)) Generic read and write step that uses the new connectors architecture
