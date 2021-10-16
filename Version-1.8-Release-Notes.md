@@ -55,14 +55,14 @@ The Metalus Delta Lake project includes step objects for updating, deleting, and
 ## Metalus GCP
 * Created a experimental BigQuerySteps
 # 1.8.3 (Draft)
-## Connectors
+## [Connectors](https://github.com/Acxiom/metalus/blob/develop/docs/connectors.md)
 * ([#255](https://github.com/Acxiom/metalus/issues/255)) New Connectors Architecture
 * ([#252](https://github.com/Acxiom/metalus/issues/252)) Generic read and write step that uses the new connectors architecture
 * ([#258](https://github.com/Acxiom/metalus/issues/258)) Create a new copy pipeline that uses the new connector architecture
 ## Steps/Pipelines
-* ([#254](https://github.com/Acxiom/metalus/issues/254)) Generic Retry for step on error and a step that will retry a specified number of times.
-* ([#258](https://github.com/Acxiom/metalus/issues/258)) Create a new copy pipeline that uses the new connector architecture
-* ([#259](https://github.com/Acxiom/metalus/issues/259)) Spark Configuration Steps
+* ([#254](https://github.com/Acxiom/metalus/issues/254)) Generic Retry for [step on error](https://github.com/Acxiom/metalus/blob/develop/docs/pipeline-steps.md#retrylimit) and a [step](https://github.com/Acxiom/metalus/blob/develop/metalus-common/docs/flowutilssteps.md#simple-retry) that will retry a specified number of times.
+* ([#258](https://github.com/Acxiom/metalus/issues/258)) Create a new [copy pipeline](https://github.com/Acxiom/metalus/blob/develop/metalus-common/docs/copyfile.md) and [load to bronze](https://github.com/Acxiom/metalus/blob/develop/metalus-common/docs/loadtobronze.md) that uses the new connector architecture
+* ([#259](https://github.com/Acxiom/metalus/issues/259)) [Spark Configuration Steps](https://github.com/Acxiom/metalus/blob/develop/metalus-common/docs/sparkconfigurationstepds.md)
 * ([#256](https://github.com/Acxiom/metalus/issues/256)) Streaming Pipeline Drivers (Kinesis and GCP PubSub) now take a credential name from the command line
 * ([#260](https://github.com/Acxiom/metalus/issues/260)) Moved Fork Step value validation to allow the forkMethod to be mapped
 ## Bug Fixes
