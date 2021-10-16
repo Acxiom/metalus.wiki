@@ -54,3 +54,17 @@ The Metalus Delta Lake project includes step objects for updating, deleting, and
 * ([#247](https://github.com/Acxiom/metalus/issues/247)) Fixed an issue related to consumerStreams with KinesisPipelineDriver.
 ## Metalus GCP
 * Created a experimental BigQuerySteps
+# 1.8.3 (Draft)
+## Connectors
+* ([#255](https://github.com/Acxiom/metalus/issues/255)) New Connectors Architecture
+* ([#252](https://github.com/Acxiom/metalus/issues/252)) Generic read and write step that uses the new connectors architecture
+* ([#258](https://github.com/Acxiom/metalus/issues/258)) Create a new copy pipeline that uses the new connector architecture
+## Steps/Pipelines
+* ([#254](https://github.com/Acxiom/metalus/issues/254)) Generic Retry for step on error and a step that will retry a specified number of times.
+* ([#258](https://github.com/Acxiom/metalus/issues/258)) Create a new copy pipeline that uses the new connector architecture
+* ([#259](https://github.com/Acxiom/metalus/issues/259)) Spark Configuration Steps
+* ([#256](https://github.com/Acxiom/metalus/issues/256)) Streaming Pipeline Drivers (Kinesis and GCP PubSub) now take a credential name from the command line
+* ([#260](https://github.com/Acxiom/metalus/issues/260)) Moved Fork Step value validation to allow the forkMethod to be mapped
+## Bug Fixes
+* ([#253](https://github.com/Acxiom/metalus/issues/253)) Secrets Manager Credential Providers not adding default credential parser
+* ([#257](https://github.com/Acxiom/metalus/issues/257)) Fork Step now allows a limit on the number of concurrent threads to be used in parallel
