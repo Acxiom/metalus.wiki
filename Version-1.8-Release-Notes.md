@@ -67,3 +67,18 @@ The Metalus Delta Lake project includes step objects for updating, deleting, and
 ## Bug Fixes
 * ([#253](https://github.com/Acxiom/metalus/issues/253)) Secrets Manager Credential Providers not adding default credential parser
 * ([#257](https://github.com/Acxiom/metalus/issues/257)) Fork Step now allows a limit on the number of concurrent threads to be used in parallel
+# 1.8.4
+## [Connectors](https://github.com/Acxiom/metalus/blob/develop/docs/connectors.md)
+* [#263](https://github.com/Acxiom/metalus/issues/263) JDBCDataConnector
+## Structured Streaming
+* [#266](https://github.com/Acxiom/metalus/issues/266) Validated streaming connectors
+* [#270](https://github.com/Acxiom/metalus/pull/270) Fixes to streaming connectors
+* [#272](https://github.com/Acxiom/metalus/issues/272) Updated DefaultPipelineDriver to simulate a streaming driver when using structured streaming
+## Application
+* [#275](https://github.com/Acxiom/metalus/issues/275) Added ability to start an application at specific executions
+## FileManager
+* [#274](https://github.com/Acxiom/metalus/pull/274) Implemented recursive file listings
+## Bug Fixes
+* [#267](https://github.com/Acxiom/metalus/issues/267) Fixed an issue with the Big Query dependency
+* [#268](https://github.com/Acxiom/metalus/pull/268) Fixed an issue with the Big Query dependency
+* [#269](https://github.com/Acxiom/metalus/pull/269) Fixed a bug with application globals mapping introduced in 1.8.3
