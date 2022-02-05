@@ -82,3 +82,13 @@ The Metalus Delta Lake project includes step objects for updating, deleting, and
 * [#267](https://github.com/Acxiom/metalus/issues/267) Fixed an issue with the Big Query dependency
 * [#268](https://github.com/Acxiom/metalus/pull/268) Fixed an issue with the Big Query dependency
 * [#269](https://github.com/Acxiom/metalus/pull/269) Fixed a bug with application globals mapping introduced in 1.8.3
+#1.8.5
+* [#278](https://github.com/Acxiom/metalus/issues/278) Fixed issues with MongoDataConnector
+* [#279](https://github.com/Acxiom/metalus/issues/279) SplitFlow now pushes global updates
+* [#281](https://github.com/Acxiom/metalus/issues/281) Fixes made while testing metalus-gcp against GCP Dataproc and Databricks GCP
+* [#284](https://github.com/Acxiom/metalus/issues/284) Moved JavascriptSteps and ScalaSteps to the core library
+* [#286](https://github.com/Acxiom/metalus/issues/286) Added support for nullable fields in the Schema object
+* [#292](https://github.com/Acxiom/metalus/issues/292) Implemented Advanced Execution flow control by supporting [execution forking](https://github.com/Acxiom/metalus/blob/develop/docs/executions.md#forks-mvp) and [conditional executions](https://github.com/Acxiom/metalus/blob/develop/docs/executions.md#execution-flow).
+* Bugfix related to S3OutputStream not properly draining the buffer.
+* Added new [ExceptionSteps](https://github.com/Acxiom/metalus/blob/develop/metalus-core/docs/exceptionsteps.md) to make throwing exceptions in a pipeline easier.
+* Enhanced [FileManagerSteps](https://github.com/Acxiom/metalus/blob/develop/metalus-common/docs/filemanagersteps.md) with additional steps.
