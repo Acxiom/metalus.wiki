@@ -100,9 +100,16 @@ The Metalus Delta Lake project includes step objects for updating, deleting, and
 * [#286](https://github.com/Acxiom/metalus/issues/286) Added support for nullable fields in the Schema object
 * Bugfix related to S3OutputStream not properly draining the buffer.
 # 1.8.6 (Pending)
+## General
+* [#308](https://github.com/Acxiom/metalus/issues/308) Allow steps to register global links
+* Added ability to pass hints to the JSON4S deserializer code within applications
+* Added new getStatus function to FileManager and implementations
+* Added a new JSON API Connector for basic data interactions
+* Created a new step to determine if a value is empty
+* Updated Schema to support long, float and boolean types
+* Pipeline now includes a description field
 ## GCP BigQuery
 * [#303](https://github.com/Acxiom/metalus/issues/303) Additional bug fixes for BigQuery support
 ## Streaming
 * [#306](https://github.com/Acxiom/metalus/issues/306) Enhancements to streaming support
-## Steps
-* [#308](https://github.com/Acxiom/metalus/issues/308) Allow steps to register global links
+* Added streaming monitor pipeline to allow executions to easily implement streaming connectors
