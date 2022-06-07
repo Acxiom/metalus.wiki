@@ -99,7 +99,7 @@ The Metalus Delta Lake project includes step objects for updating, deleting, and
 ## BugFixes
 * [#286](https://github.com/Acxiom/metalus/issues/286) Added support for nullable fields in the Schema object
 * Bugfix related to S3OutputStream not properly draining the buffer.
-# 1.8.6 (Pre-release)
+# 1.8.6 (Pending)
 ## GCP BigQuery
 * [#303](https://github.com/Acxiom/metalus/issues/303) Additional bug fixes for BigQuery support
 ## Streaming
