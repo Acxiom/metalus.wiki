@@ -99,7 +99,7 @@ The Metalus Delta Lake project includes step objects for updating, deleting, and
 ## BugFixes
 * [#286](https://github.com/Acxiom/metalus/issues/286) Added support for nullable fields in the Schema object
 * Bugfix related to S3OutputStream not properly draining the buffer.
-# 1.8.6 (Pending)
+# 1.8.6
 ## General
 * [#308](https://github.com/Acxiom/metalus/issues/308) Allow steps to register global links
 * Added ability to pass hints to the JSON4S deserializer code within applications
