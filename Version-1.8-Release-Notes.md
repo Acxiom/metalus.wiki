@@ -96,7 +96,7 @@ The Metalus Delta Lake project includes step objects for updating, deleting, and
 ## Core
 * [#284](https://github.com/Acxiom/metalus/issues/284) Moved JavascriptSteps and ScalaSteps to the core library
 * Added new [ExceptionSteps](https://github.com/Acxiom/metalus/blob/develop/metalus-core/docs/exceptionsteps.md) to make throwing exceptions in a pipeline easier.
-## BugFixes
+## Bug Fixes
 * [#286](https://github.com/Acxiom/metalus/issues/286) Added support for nullable fields in the Schema object
 * Bugfix related to S3OutputStream not properly draining the buffer.
 # 1.8.6
@@ -113,3 +113,7 @@ The Metalus Delta Lake project includes step objects for updating, deleting, and
 ## Streaming
 * [#306](https://github.com/Acxiom/metalus/issues/306) Enhancements to streaming support
 * Added streaming monitor pipeline to allow executions to easily implement streaming connectors
+# 1.8.7
+## Bug fixes
+* Fixed an issue where execution forks do not run the join pipelines
+* Added a new property named `executionForkValueIndex` to each fork execution to indicate the index within the value list of the current execution
