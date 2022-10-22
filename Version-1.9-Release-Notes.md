@@ -11,3 +11,6 @@
 * ([#330](https://github.com/Acxiom/metalus/issues/330)) Added new tags to the StepFunction annotation which will be added to the tags metadata for steps
 # 1.9.3
 * ([#337](https://github.com/Acxiom/metalus/issues/337)) Push fork information to child executions
+# 1.9.4
+* Added Spark 3.3 support
+* Changes to the Metalus GCP jar for Pub/Sub
